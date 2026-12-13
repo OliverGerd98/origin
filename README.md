@@ -71,12 +71,15 @@ flowchart LR
 Eine gemeinsame Analyse-Canvas zeigt die ausgewerteten Gesellschafterlisten mit den zugehörigen natürlichen Personen und Gesellschaften. Jede Liste ist mit dem Original-PDF verknüpft.
 
 ---
-
 ## 1. Installation und Vorbereitung (macOS)
 
 ### 1.1 ORIGIN herunterladen
 
-In diesem GitHub-Repository auf **Code → Download ZIP** klicken.
+Das vollständige ORIGIN-Softwarepaket für macOS über den folgenden Link herunterladen:
+
+[**Download ORIGIN – Public Beta RC1 (.zip)**](https://github.com/OliverGerd98/origin/raw/refs/heads/main/ORIGIN_Public_RC1_Mac.zip)
+
+Das Paket enthält sämtliche erforderlichen ORIGIN-Programmdateien. Eine bestehende ORIGIN-Installation ist nicht erforderlich.
 
 ### 1.2 Python installieren
 
