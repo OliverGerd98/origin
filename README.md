@@ -230,3 +230,22 @@ Die Lizenzierung der eigenen ORIGIN-Komponenten ist vor dem öffentlichen Releas
 **ORIGIN** · From historical shareholder lists to visual ownership structures.
 
 </div>
+
+
+## Development & Credits
+
+**ORIGIN**
+
+Developed by Oliver Schüürmann.
+
+Konzeption, Prozessautomatisierung, KI-gestützte Dokumentenanalyse und Visualisierung historischer Gesellschafterstrukturen.
+
+**Third-Party Attribution**
+
+Die technische Grundlage des Handelsregister-Retrievers basiert auf dem Open-Source-Projekt [handelsregister-cli](https://github.com/DespotB/handelsregister-cli) von Despot Bitschnau, veröffentlicht unter der MIT-Lizenz.
+
+Der Retriever wurde für den spezifischen Anwendungsfall von ORIGIN angepasst und um eine KI-gestützte Analyse-Engine sowie eine automatisierte Obsidian-Canvas-Integration ergänzt.
+
+Copyright © 2026 Despot Bitschnau (handelsregister-cli).
+
+Die ursprünglichen Lizenz- und Copyright-Hinweise sind im Softwarepaket enthalten.
