@@ -1,3 +1,54 @@
+# ORIGIN
+
+### Open-Source Shareholder Intelligence Tool for Pre-Seed & Seed Investor Research
+
+**Local Execution | AI-powered Extraction | Historical Shareholder Mapping**
+
+## Hintergrund und Problemstellung
+
+Die Identifikation früher Investoren deutscher Start-ups ist häufig mit erheblichem manuellem Rechercheaufwand verbunden. Historische Gesellschafterlisten müssen im Handelsregister recherchiert, einzeln heruntergeladen, ausgewertet und die darin aufgeführten Gesellschafter manuell erfasst werden.
+
+Eine strukturierte Visualisierung der historischen Gesellschafterentwicklung fehlt dabei häufig.
+
+## Über ORIGIN
+
+ORIGIN ist ein kostenloses, lokal ausgeführtes und KI-gestütztes Shareholder Intelligence Tool zur automatisierten Analyse und Visualisierung historischer Gesellschafterstrukturen deutscher Unternehmen.
+
+Der Fokus liegt auf den bis zu vier ältesten auffindbaren, datierten Gesellschafterlisten, um insbesondere potenzielle Pre-Seed- und Seed-Investoren zu identifizieren.
+
+## Key Features
+
+- **Automated Document Retrieval:** Gezielter Abruf historischer Gesellschafterlisten aus dem deutschen Handelsregister.
+- **AI-powered Extraction:** Automatisierte Extraktion natürlicher Personen und Gesellschaften mittels OpenAI API.
+- **Historical Shareholder Mapping:** Chronologische Darstellung historischer Gesellschafterstrukturen.
+- **Interactive Visualization:** Automatisierte Visualisierung in Obsidian Canvas.
+- **Source Traceability:** Direkte Verlinkung der zugrunde liegenden Originaldokumente.
+- **Local Data Storage:** Lokale Speicherung sämtlicher Dokumente und Analyseergebnisse.
+- **Bring Your Own API Key:** Nutzung eines persönlichen OpenAI API-Schlüssels.
+
+## Zielgruppe
+
+- Venture-Capital-Investoren
+- Business Angels
+- Gründerinnen und Gründer
+- Investment Professionals
+- M&A- und Research-Analysten
+
+## Funktionsweise
+
+Firmierung eingeben → Gesellschafterlisten abrufen → KI-gestützte Dokumentenanalyse → Historische Gesellschafterstruktur visualisieren.
+
+## Entwicklungsstatus
+
+ORIGIN ist ein experimentelles Open-Source-Projekt für macOS. Die Kernfunktionen wurden unter realen Bedingungen getestet. Eine umfassende Validierung auf unterschiedlichen Systemkonfigurationen steht noch aus.
+
+Die Nutzung erfolgt eigenverantwortlich unter Berücksichtigung der Nutzungsordnung des Handelsregisters und der geltenden Datenschutzbestimmungen. Für die KI-gestützte Dokumentenanalyse können API-Kosten entstehen.&#x20;
+
+
+
+
+
+
 # ORIGIN | Installation & User Guide
 
 ## 1. Installation und Vorbereitung (macOS)
