@@ -25,7 +25,7 @@
 
 <!-- Vor der Veröffentlichung: anonymisierten Screenshot mit fiktiven bzw. vollständig anonymisierten Namen unter assets/origin-preview.png ablegen. -->
 
-![ORIGIN – Historical Shareholder Mapping in Obsidian Canvas](assets/origin-preview.png)
+![ORIGIN – Historical Shareholder Mapping in Obsidian Canvas](https://github.com/OliverGerd98/origin/blob/main/Bildschirmfoto%202026-12-13%20um%2013.16.08.png)
 
 *Beispielhafte Visualisierung einer historischen Gesellschafterstruktur in Obsidian Canvas. Die Darstellung verbindet das Unternehmen mit datierten Gesellschafterlisten und den darin aufgeführten Gesellschaftern. Grün markiert erstmals in einer späteren analysierten Liste beobachtete Gesellschafter, nicht bestätigte Investmentzeitpunkte.*
 
